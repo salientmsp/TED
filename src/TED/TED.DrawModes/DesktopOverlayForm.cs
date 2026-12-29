@@ -77,7 +77,7 @@ namespace TED.DrawModes
             refreshTimer.Start();
         }
 
-        protected override void OnClosed(EventArgs e)
+        protected override void OnFormClosed(FormClosedEventArgs e)
         {
             refreshTimer.Stop();
             repairTimer.Stop();
@@ -88,7 +88,7 @@ namespace TED.DrawModes
             SystemEvents.SessionSwitch -= OnDesktopChanged;
             refreshTimer.Dispose();
             repairTimer.Dispose();
-            base.OnClosed(e);
+            base.OnFormClosed(e);
         }
 
         protected override void OnPaintBackground(PaintEventArgs e)
