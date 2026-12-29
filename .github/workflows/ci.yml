@@ -17,16 +17,16 @@ permissions:
 
 jobs:
   build:
-    # WinForms (net8.0-windows) can only build on Windows.
+    # WinForms (net11.0-windows) can only build on Windows.
     runs-on: windows-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v7
 
       - name: Set up .NET
-        uses: actions/setup-dotnet@v5
+        uses: actions/setup-dotnet@v6
         with:
-          dotnet-version: '8.0.x'
+          dotnet-version: '11.0.x'
 
       - name: Restore
         run: dotnet restore src/TED.sln

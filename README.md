@@ -119,7 +119,7 @@ Add your token as the dictionary key and the substituted value provider as the v
 
 ## Building from source
 
-If you would rather not trust the prebuilt binaries, TED builds from source with only the .NET 8 SDK. The build script produces all three architectures in both framework-dependent and self-contained flavours, and writes a `SHA256SUMS.txt` manifest alongside them:
+If you would rather not trust the prebuilt binaries, TED builds from source with only the .NET 11 SDK. The build script produces all three architectures in both framework-dependent and self-contained flavours, and writes a `SHA256SUMS.txt` manifest alongside them:
 
 ```powershell
 pwsh build/Publish.ps1
